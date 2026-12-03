@@ -758,10 +758,6 @@
       <a href="mailto:" data-mail><svg><use href="#i-mail"/></svg><span><small>Email</small><span data-mail-text>flp.assainissement91@gmail.com</span></span></a>
       <div><svg><use href="#i-pin"/></svg><span><small>Zone d’intervention</small>Toute l’<span data-zone>Île-de-France</span></span></div>
     </div>
-    <div class="social">
-      <p class="handle">@FLP.ASSAINISSEMENT</p>
-      <ul id="social"></ul>
-    </div>
   </div>
 </section>
 
@@ -806,8 +802,6 @@
   document.querySelectorAll("[data-mail-text]").forEach(el => el.textContent = C.email);
   document.querySelectorAll("[data-zone]").forEach(el => el.textContent = C.zone);
   document.getElementById("year").textContent = new Date().getFullYear();
-  document.getElementById("social").innerHTML = Object.entries(C.reseaux)
-    .map(([n,u]) => `<li><a href="${u}" target="_blank" rel="noopener" data-social="${n}">${n}</a></li>`).join("");
 
   // Suivi des clics d'appel / email / réseaux (GTM, GA4, Google Ads)
   document.addEventListener("click", e => {
